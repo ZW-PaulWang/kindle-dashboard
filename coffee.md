@@ -69,3 +69,10 @@ Each saved bean is a `##` heading followed by `- Key: value` lines.
 - Roast: Light - Medium
 - Ratio: 1:2
 - Time: 30 s
+
+## Hologram
+- Grams: 20.0 g
+- Grind: 6
+- Roast: Medium
+- Ratio: 1:2.2
+- Time: 30 - 35 s
