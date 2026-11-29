@@ -1,15 +1,13 @@
 # Today's Menu
-Date: 2026-11-03
+Date: 2026-11-29
 
 ## Breakfast
-- Protein Bar
-- Americano
 
 ## Lunch
-- Oven Turkey Sandwich: with spring mix, mayo, and cheese
+- Dumplings
+- Dim Sum
+- Spinach: with sesame and soy sauce
 
 ## Dinner
-- Atlantic Salmon: with lemon and mushrooms
-- White Asparagus: with garlic and peppers
-- Cold black fungus: with soy sauce, balsamic vinegar, and scallions
-- Lady M Matcha Cake
+- Braised Ox Tails: with tomatoes, cabbages, and spices.
+- Clay Pot Rice: with sausage and bok choi.
