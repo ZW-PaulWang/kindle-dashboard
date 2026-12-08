@@ -1,13 +1,14 @@
 # Today's Menu
-Date: 2026-11-29
+Date: 2026-12-08
 
 ## Breakfast
+- Protein Bar
 
 ## Lunch
-- Dumplings
-- Dim Sum
-- Spinach: with sesame and soy sauce
+- Kimbap Rolls
+- Fried Eggs
 
 ## Dinner
-- Braised Ox Tails: with tomatoes, cabbages, and spices.
-- Clay Pot Rice: with sausage and bok choi.
+- Scrambled Eggs: with shrimp, scallions
+- Stir-fried Beans: with sausage, soy sauce
+- Arugula Salad: with marinated cheese, crab meat, balsamic vinegar
